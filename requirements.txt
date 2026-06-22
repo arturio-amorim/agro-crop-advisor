@@ -1,0 +1,9 @@
+# The recommendation engine is pure-Python (no deps, no key).
+# Only the plain-language advice step uses an LLM.
+
+# --- LLM advisory (optional; key in .env) ---
+anthropic>=0.39          # default provider
+openai>=1.40             # optional alternative
+
+python-dotenv>=1.0
+pytest>=8.0

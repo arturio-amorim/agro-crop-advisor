@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agro-crop-advisor"
+version = "0.1.0"
+description = "Recommend suitable crops from soil + climate with a transparent scoring engine, then explain the choice with an LLM."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Arturio Amorim Sobrinho" }]
+keywords = ["agritech", "agriculture", "crop-recommendation", "llm", "ai", "agronomy"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

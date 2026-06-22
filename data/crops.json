@@ -1,0 +1,10 @@
+[
+  {"name": "rice",      "n": [60, 120], "p": [20, 60], "k": [20, 45],  "ph": [5.0, 6.5], "temperature": [20, 30], "humidity": [70, 90], "rainfall": [150, 300]},
+  {"name": "wheat",     "n": [50, 100], "p": [30, 60], "k": [20, 45],  "ph": [6.0, 7.5], "temperature": [12, 25], "humidity": [50, 70], "rainfall": [50, 120]},
+  {"name": "maize",     "n": [60, 120], "p": [30, 70], "k": [20, 50],  "ph": [5.5, 7.0], "temperature": [18, 30], "humidity": [50, 75], "rainfall": [80, 200]},
+  {"name": "soybean",   "n": [20, 60],  "p": [30, 70], "k": [30, 60],  "ph": [6.0, 7.0], "temperature": [20, 30], "humidity": [60, 80], "rainfall": [80, 180]},
+  {"name": "cotton",    "n": [60, 120], "p": [20, 60], "k": [30, 60],  "ph": [6.0, 7.5], "temperature": [21, 32], "humidity": [50, 70], "rainfall": [60, 120]},
+  {"name": "coffee",    "n": [60, 120], "p": [15, 40], "k": [40, 80],  "ph": [5.5, 6.5], "temperature": [18, 26], "humidity": [60, 80], "rainfall": [150, 300]},
+  {"name": "sugarcane", "n": [70, 140], "p": [20, 60], "k": [40, 80],  "ph": [6.0, 7.5], "temperature": [21, 32], "humidity": [60, 85], "rainfall": [150, 300]},
+  {"name": "banana",    "n": [80, 140], "p": [30, 70], "k": [80, 140], "ph": [5.5, 7.0], "temperature": [22, 32], "humidity": [70, 90], "rainfall": [120, 250]}
+]
